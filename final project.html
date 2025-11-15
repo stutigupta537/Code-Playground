@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stuti — Portfolio</title>
+  <link rel="stylesheet" href="final project style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Stuti</h1>
+      <nav class="main-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Education / Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+    
+      <div class="hero-inner">
+        <img id="profile-pic" src="stuti picture.jpeg" alt="Stuti" />
+        <div class="hero-text">
+          <h2>Hi, I'm Stuti</h2>
+          <p>Web Developer, Student and Designer</p>
+          <a class="cta" href="#projects">See my work</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container card">
+      <h3>About Me</h3>
+      <p>Hi, I'm Stuti! I am learning HTML, CSS and JavaScript. I am a reading enthusiast. I love to take on new challenges and like working in tandem with a team. I am currently pursuing BTech in Delhi Technological University, specializing in CSE.</p>
+    </section>
+
+    <section id="skills" class="container card">
+      <h3>Education, Skills and Extraordinary Achievements</h3>
+      <div class="grid skills-grid">
+        <div>
+          <h4>Education</h4>
+          <p>Class 12- 2025 (90.2%)</p>
+          <p>Class 10-2023 (98.2%)</p>
+          <p>Achieved AIR 4 in Silverzone Science Olypiad, 2023</p>
+          <p>Won Aryabhatta Maths Challenge (2022) </p>
+          <p>Won two rounds of Bombay Stock Exchange quiz (2021)</p>
+        </div>
+        <div>
+          <h4>Skills</h4>
+          <ul>
+            <li>HTML &amp; CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="container card">
+      <h3>Projects / Portfolio</h3>
+      <div class="grid projects-grid">
+        <article class="project">
+          <h4>To-Do List App</h4>
+          <p>A task manager built using JavaScript with CRUD functionality and data persistence using localStorage.</p>
+          
+        </article>
+        <article class="project">
+          <h4>Calculator</h4>
+          <p>A simple command-line calculator that performs basic arithmetic operations and handles errors gracefully.</p>
+        </article>
+        
+      </div>
+    </section>
+
+    <section id="contact" class="container card">
+      <h3>Contact</h3>
+      <p>Drop me a line at <a href="mailto:stutigupta537@gmail.com">stutigupta537@gmail.com</a> or use the form below.</p>
+      <form class="contact-form" action="#" onsubmit="alert('Form submission is disabled in this demo. Replace action with your endpoint.'); return false;">
+        <label>
+          Name
+          <input type="text" name="name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required>
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="4" required></textarea>
+        </label>
+        <div class="form-actions">
+          <button type="submit">Send</button>
+          <button type="reset" class="secondary">Reset</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year">2025</span> Stuti— Built with ❤️</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
